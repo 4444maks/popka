@@ -223,3 +223,90 @@ nav h2{
 .blochekk:hover .aaa::after{
     transform: translateX(6px);
 }
+.a5{
+    width: 100%;
+    height: 380px;
+    background: #e6c744;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.o1{
+    width: 450px;
+    height: 80px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-evenly;     
+    flex-wrap: wrap;
+}
+
+#i1{
+    width: 70%;
+    height: 85px;
+    background: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+#i2{
+    width: 60%;
+    height: 35px;
+    background: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+#i3{
+    width: 60%;
+    border: none;
+    outline: none;
+    padding-left: 10px;
+}
+
+.imk1{
+    width: 120px;
+    height: 100%;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+.a6{
+    width: 100%;
+    min-height: 250px;
+    background: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.o2{
+    display: flex;
+    gap: 10px;
+}
+
+.o2 i{
+    width: 35px;
+    height: 35px;
+    background: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
